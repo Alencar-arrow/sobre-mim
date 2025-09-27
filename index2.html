@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil de Usuário - Gilberto</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'background': '#0D0E13',
+                        'card-bg': '#181A20',
+                        'text-base': '#C0C0C0',
+                        'accent-tech': '#00FFFF',
+                        'secondary-dark': '#2A2C35',
+                    },
+                    boxShadow: {
+                        'neon-sm': '0 0 5px rgba(0, 255, 255, 0.6)',
+                        'neon-lg': '0 0 15px rgba(0, 255, 255, 0.4)',
+                    },
+                    fontFamily: {
+                        'mono': ['Source Code Pro', 'monospace'],
+                        'sans': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Source Code Pro', monospace;
+        }
+        .hytech-border {
+            border: 1px solid #2A2C35;
+            position: relative;
+            transition: all 0.3s ease-out;
+        }
+        .hytech-border:hover {
+            border-color: #00FFFF;
+            box-shadow: 0 0 8px rgba(0, 255, 255, 0.4);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="bg-background relative">
+
+    <a href="./index3.html" class="fixed top-4 left-4 md:top-6 md:left-6 bg-accent-tech text-background p-2 rounded-lg text-sm font-semibold shadow-md transition duration-200 hover:bg-accent-tech/90 z-50">
+        &larr; Avançar
+    </a>
+
+    <div class="flex items-center justify-center min-h-screen p-4 text-text-base">
+        <div class="w-full max-w-5xl bg-card-bg p-8 md:p-12 shadow-2xl border border-secondary-dark rounded-sm">
+
+            <header class="mb-10 pb-4 border-b border-accent-tech/50">
+                <h1 class="text-3xl md:text-4xl font-bold text-accent-tech text-center tracking-widest">
+                    // USER PROFILE - GILBERTO
+                </h1>
+                <p class="text-center text-sm text-text-base/70 mt-1">[ACCESS GRANTED: PROFILE DATA]</p>
+            </header>
+
+            <div class="flex flex-col md:flex-row justify-between gap-8 md:gap-4">
+
+                <div class="w-full md:w-1/3 flex flex-col gap-4">
+                    <h2 class="text-xl font-bold text-accent-tech mb-2">// CORE SPECS</h2>
+                    <div class="hytech-border p-4 rounded-sm">
+                        <span class="text-text-base">Education:</span> <span class="text-accent-tech font-semibold">Técnico em Desenvolvimento de sistemas(ETEC)</span>
+                    </div>
+                    <div class="hytech-border p-4 rounded-sm">
+                        <span class="text-text-base">Interests:</span> <span class="text-accent-tech font-semibold">Tecnologia & Programação</span>
+                    </div>
+                    <div class="hytech-border p-4 rounded-sm">
+                        <span class="text-text-base">Status:</span> <span class="text-accent-tech font-semibold">Aprendizado Contínuo</span>
+                    </div>
+                </div>
+
+                <div class="w-full md:w-1/3 flex-shrink-0 flex flex-col items-center">
+                    <h2 class="text-xl font-bold text-accent-tech mb-4">// VISUAL DATA</h2>
+                    <div class="w-64 h-64 border-4 border-accent-tech shadow-neon-lg relative overflow-hidden rounded-sm">
+                        <div class="absolute inset-0 bg-repeat bg-center opacity-10" style="background-size: 20px 20px; background-image: linear-gradient(to right, #00FFFF 1px, transparent 1px), linear-gradient(to bottom, #00FFFF 1px, transparent 1px);"></div>
+                        <img src="imgs/eu.jpeg" alt="Foto de Perfil" class="w-full h-full object-cover relative z-10">
+                    </div>
+                </div>
+
+                <div class="w-full md:w-1/3 flex flex-col gap-4">
+                    <h2 class="text-xl font-bold text-accent-tech mb-2">// PERSONAL LOGS</h2>
+                    <div class="hytech-border p-4 rounded-sm">
+                        <span class="text-text-base">Activity 1:</span> <span class="text-accent-tech font-semibold">Academia & Vôlei</span>
+                    </div>
+                    <div class="hytech-border p-4 rounded-sm">
+                        <span class="text-text-base">Activity 2:</span> <span class="text-accent-tech font-semibold">Séries & Filosofia</span>
+                    </div>
+                    <div class="hytech-border p-4 rounded-sm">
+                        <span class="text-text-base">Priority:</span> <span class="text-accent-tech font-semibold">Crescimento Pessoal e Profissional</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <footer class="text-center mt-12 pt-6 border-t border-secondary-dark">
+                <p class="text-text-base font-semibold text-lg mb-4">// EXECUTION MESSAGE: MAXIMUM DETERMINATION</p>
+                    <a href="https://www.instagram.com/gil_alencar05/" target="_blank" class="text-accent-tech hover:text-accent-tech/80 font-bold text-lg tracking-widest transition duration-300 shadow-neon-sm p-2 inline-block border-2 border-accent-tech">
+                        ACCESS.SOCIAL@GILBERTO.ALENCAR
+                    </a>
+            </footer>
+
+        </div>
+    </div>
+
+</body>
+</html>
